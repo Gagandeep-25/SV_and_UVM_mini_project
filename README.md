@@ -1,5 +1,32 @@
 # SystemVerilog and UVM Mini Projects
 
+`UVM` · `SYSTEMVERILOG` · `DIGITAL-DESIGN`
+
+Small verification environments for registers, multiplexers and arithmetic blocks.
+
+## How it works
+
+Begin with the D flip-flop. Its scoreboard compares sampled input and output outside reset. Compare the sampling edge with the sequential adder monitor before reusing the checker.
+
+[Start with the source](Data_flipflop_verification_UVM/DUT_interface.sv) · [Related implementation](Data_flipflop_verification_UVM/scoreboard.sv)
+
+## Suggested validation
+
+Toggle D every cycle and assert reset between two different bits. Compare against the input captured at the intended clock edge.
+
+## Review note
+
+A DFF mismatch prints TEST FAILED at information severity. Report an error and check the reset output explicitly.
+
+---
+
+[Gagandeep L S](https://github.com/Gagandeep-25) · [Project files](https://github.com/Gagandeep-25/SV_and_UVM_mini_project)
+
+---
+
+<details>
+<summary>Original project notes and supporting material</summary>
+
 ## Overview
 
 This repository contains a comprehensive collection of **SystemVerilog and UVM-based verification mini projects**. Each project demonstrates practical application of verification methodologies, UVM frameworks, and hardware design patterns for digital circuits.
@@ -411,3 +438,5 @@ MIT License - Feel free to use, modify, and distribute these projects for educat
 **Last Updated:** December 2025
 
 **Note:** These are educational mini projects designed to demonstrate verification concepts and best practices in digital hardware design. They serve as excellent reference materials for learning SystemVerilog and UVM frameworks.
+
+</details>
